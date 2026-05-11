@@ -1,0 +1,7 @@
+resource_id,resource_type,available_from,available_to,max_capacity
+MRI_1,MRI,08:00,18:00,12
+CT_1,CT_Scan,08:00,20:00,25
+LAB_1,Blood_Test,07:00,19:00,80
+DOC_1,Consultation,09:00,18:00,30
+CHEMO_1,Chemotherapy,08:00,16:00,10
+PHYSIO_1,Physiotherapy,10:00,18:00,20

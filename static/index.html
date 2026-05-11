@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Healthcare Scheduling</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel booking-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Healthcare operations</p>
+          <h1>Book an available appointment slot</h1>
+        </div>
+
+        <form id="booking-form" class="form-grid">
+          <label>
+            Patient name
+            <input id="patient_name" name="patient_name" required placeholder="Patient name" />
+          </label>
+
+          <label>
+            Age
+            <input id="age" name="age" type="number" min="1" max="120" required value="35" />
+          </label>
+
+          <label>
+            Modality
+            <select id="modality" name="modality" required></select>
+          </label>
+
+          <label>
+            Preferred day
+            <select id="preferred_day" name="preferred_day" required>
+              <option>Monday</option>
+              <option>Tuesday</option>
+              <option>Wednesday</option>
+              <option>Thursday</option>
+              <option>Friday</option>
+              <option>Saturday</option>
+            </select>
+          </label>
+
+          <label>
+            Duration
+            <input id="duration_minutes" name="duration_minutes" type="number" min="10" step="5" required value="30" />
+          </label>
+
+          <label>
+            Available slot
+            <select id="start_time" name="start_time" required></select>
+          </label>
+
+          <label class="wide">
+            Symptoms
+            <textarea id="symptoms" name="symptoms" required placeholder="Describe symptoms"></textarea>
+          </label>
+
+          <label class="wide">
+            Doctor note
+            <textarea id="doctor_note" name="doctor_note" required placeholder="Clinical note or referral reason"></textarea>
+          </label>
+
+          <button type="submit">Book appointment</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="section-heading compact">
+          <p class="eyebrow">Confirmed schedule</p>
+          <h2 id="status-title">Select details to view slots</h2>
+        </div>
+        <div id="confirmation" class="confirmation empty">No appointment booked yet.</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Patient</th>
+                <th>Modality</th>
+                <th>Resource</th>
+                <th>Priority</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

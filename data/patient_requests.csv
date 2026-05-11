@@ -1,0 +1,28 @@
+patient_id,patient_name,modality,symptoms,age,doctor_note,duration_minutes,preferred_day
+P1,Rahul,MRI,Severe headache and dizziness,62,Possible stroke,45,Monday
+P2,Sneha,MRI,Mild abdominal pain,29,Rule out infection,20,Monday
+P3,Aman,MRI,Fever for 2 days,24,Routine test,10,Monday
+P4,Riya,Consultation,Chest pain,54,Cardiac evaluation needed,30,Tuesday
+P5,Vikram,Chemotherapy,Tumor treatment cycle,48,Urgent oncology session,120,Tuesday
+P6,Priya,Physiotherapy,Knee pain recovery,31,Routine rehab,30,Wednesday
+P7,Rahul,CT_Scan,Headache,35,Need unrgent help,30,Monday
+P8,Rahul,CT_Scan,Headache,35,Need unrgent help,30,Monday
+P9,Rahul,Chemotherapy,Headache,35,Need urgent help,30,Monday
+P10,Rahul,Chemotherapy,Headache,35,Need urgent help,30,Monday
+P11,Rahul,Chemotherapy,Headache,35,Need urgent help,30,Monday
+P12,Rahul,Chemotherapy,Headache,35,Need urgent help,30,Monday
+P13,rahul,Blood_Test,pain in head,35,Headache,30,Monday
+P14,rahul,Blood_Test,pain in head,35,Headache,30,Monday
+P15,rahul,Blood_Test,pain in head,35,Headache,30,Monday
+P16,rahul,Blood_Test,pain in head,35,Headache,30,Monday
+P17,ravi,Blood_Test,Pain,1,Stomach upset,30,Wednesday
+P18,ravi,Blood_Test,Pain,1,Stomach upset,30,Wednesday
+P19,ravi,Blood_Test,Pain,1,Stomach upset,30,Wednesday
+P20,ravi,Blood_Test,Pain,1,Stomach upset,30,Wednesday
+P21,Rahul,Consultation,Pain in back,63,Not able to work,75,Tuesday
+P22,Rahul,Consultation,Pain in back,63,Not able to work,75,Tuesday
+P23,ravi,Blood_Test,cvvc c,61,fvcv,30,Thursday
+P24,ravi,Blood_Test,cvvc c,61,fvcv,30,Thursday
+P25,ravi,Blood_Test,cvvc c,61,fvcv,30,Thursday
+P26,ravi,Blood_Test,cvvc c,61,fvcv,30,Thursday
+P27,ravi,Blood_Test,cvvc c,61,fvcv,30,Thursday
